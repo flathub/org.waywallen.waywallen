@@ -40,8 +40,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/protocolbuffers/protobuf.git
-        commit: 2c74169b34066ceb8ddb6b882fcb3fb32d737a55
-        tag: v36.2
+        commit: 0ff1aa5eaf4fca1b1c1c6c857182328d02c475b3
+        tag: v37.0
         x-checker-data:
           type: json
           url: https://api.github.com/repos/protocolbuffers/protobuf/releases/latest
@@ -108,8 +108,8 @@ modules:
       - cp -a bin share /app/
     sources:
       - type: archive
-        url: https://github.com/litocpp/lito/releases/download/v0.8.13/lito-v0.8.13-linux-x86_64.tar.gz
-        sha256: 055399f009c95977e6727cce0b0f918bb3fbf51c9f806b5064ece459a31bfc4f
+        url: https://github.com/litocpp/lito/releases/download/v0.8.19/lito-v0.8.19-linux-x86_64.tar.gz
+        sha256: 1f06fd29ad10e0be282094208ce35977cb9908c0620b10f7f870e4c14a6f8793
         only-arches:
           - x86_64
         x-checker-data:
@@ -120,8 +120,8 @@ modules:
           url-query: '"https://github.com/litocpp/lito/releases/download/v" + $version
             + "/lito-v" + $version + "-linux-x86_64.tar.gz"'
       - type: archive
-        url: https://github.com/litocpp/lito/releases/download/v0.8.13/lito-v0.8.13-linux-aarch64.tar.gz
-        sha256: c6eef42f07675b5ce2d2ec7f81b5b1eee7f7387fece7a8aeab3f0e0689216431
+        url: https://github.com/litocpp/lito/releases/download/v0.8.19/lito-v0.8.19-linux-aarch64.tar.gz
+        sha256: be535fd47303317bdfb0d724998ac495166ca16a0f9eb451a897027f3b2a3950
         only-arches:
           - aarch64
         x-checker-data:
@@ -147,7 +147,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/waywallen/waywallen.git
-        commit: fe2218d084926916ea64da9e1929d382f40ef416
+        tag: v0.6.3
+        commit: a433861a0e552148875feef73e664797cbc379be
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
