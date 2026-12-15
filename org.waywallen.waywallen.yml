@@ -1,7 +1,7 @@
 app-id: org.waywallen.waywallen
-runtime: org.kde.Platform
-runtime-version: '6.11'
-sdk: org.kde.Sdk
+runtime: org.freedesktop.Platform
+runtime-version: '26.08'
+sdk: org.freedesktop.Sdk
 sdk-extensions:
   - org.freedesktop.Sdk.Extension.llvm22
   - org.freedesktop.Sdk.Extension.rust-stable
@@ -48,31 +48,6 @@ modules:
           tag-query: .tag_name
           timestamp-query: .published_at
           version-query: $tag | sub("^[vV]"; "")
-    cleanup:
-      - '*'
-
-  - name: qt6-grpc
-    buildsystem: cmake-ninja
-    post-install:
-      - ln -s /app/lib/*-linux-gnu/*.so* /app/lib/
-    sources:
-      - type: git
-        url: https://github.com/qt/qtgrpc.git
-        tag: v6.11.1
-        commit: 246eb3e3f33bde5ae90bcc8fc1ee54b9381fc60a
-
-  - name: spirv-tools
-    buildsystem: cmake-ninja
-    sources:
-      - type: git
-        url: https://github.com/KhronosGroup/SPIRV-Tools.git
-        tag: v2025.4
-        commit: 7f2d9ee926f98fc77a3ed1e1e0f113b8c9c49458
-      - type: git
-        url: https://github.com/KhronosGroup/SPIRV-Headers.git
-        tag: vulkan-sdk-1.4.335.0
-        commit: b824a462d4256d720bebb40e78b9eb8f78bbb305
-        dest: external/spirv-headers
     cleanup:
       - '*'
 
@@ -142,13 +117,12 @@ modules:
       env:
         CARGO_HOME: /run/build/waywallen/cargo
     build-commands:
-      - lito install --profile relwithdebinfo --prefix /app --source-bundle .lito/source-bundle
+      - lito install --profile flatpak --prefix /app --source-bundle .lito/source-bundle
         --offline
     sources:
       - type: git
         url: https://github.com/waywallen/waywallen.git
-        tag: v0.6.3
-        commit: a433861a0e552148875feef73e664797cbc379be
+        commit: 61ed3c479f82797f52df34c8484fb732236ca44c
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
