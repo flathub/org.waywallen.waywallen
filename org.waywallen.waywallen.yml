@@ -154,3 +154,27 @@ modules:
           tag-pattern: ^v([\d.]+)$
           is-main-source: true
       - ./waywallen-lito.json
+
+  # Keep Waywallen on the SDK's FFmpeg. Older OWE binaries need the FFmpeg 7 ABI.
+  - name: ffmpeg7
+    buildsystem: simple
+    build-commands:
+      - >-
+        ./configure --prefix=/app
+        --enable-shared --disable-static --disable-stripping
+        --disable-programs --disable-doc
+        --disable-avdevice --disable-avfilter --disable-postproc
+        --disable-muxers --disable-encoders --enable-encoder=png,libjxl
+        --disable-autodetect --enable-zlib --enable-libdav1d --enable-libjxl
+        --enable-libdrm --enable-vaapi --enable-vulkan
+      - make -j${FLATPAK_BUILDER_N_JOBS} install-libs
+    cleanup:
+      - /lib/*.so
+    sources:
+      - type: git
+        url: https://github.com/FFmpeg/FFmpeg.git
+        tag: n7.1.6
+        commit: bfc1195a2bc9b3d88cd4d1fddfb23193a6ef08ee
+        x-checker-data:
+          type: git
+          tag-pattern: ^n(7\.1\.\d+)$
