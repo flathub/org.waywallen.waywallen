@@ -1,7 +1,7 @@
 [
   {
-    "commit": "d1dadc03071c291fdc3b21b76ee51f4eb64d43a5",
-    "dest": ".lito/source-bundle/v1/git/8a1074a94e5064faa7f6ffc6922b65c349d228b4d20cffaabe4259c7ae26449a",
+    "commit": "7b926272d6408bebbaf18f62a49d12ead3fc25ce",
+    "dest": ".lito/source-bundle/v1/git/e32c8c3f62ee8ab1a561a43b8fb3735cb59ab0f23b2007cd3a748a6281c2dc7e",
     "type": "git",
     "url": "https://github.com/hypengw/wavsen.git"
   },
@@ -18,8 +18,8 @@
     "url": "https://github.com/vecren/vecgltf.git"
   },
   {
-    "commit": "7b53167e9f647b426d7dcb718ffe760a56b79857",
-    "dest": ".lito/source-bundle/v1/git/7027439cb3a5eb773ce28fbb3a100448a935cf1525981a36cb3ddab16dc81eb0",
+    "commit": "3a27e462da5d2c3d393428ea6d62172e52eb1637",
+    "dest": ".lito/source-bundle/v1/git/81de165a9719a33c51347e2a248e2156eabd4fcf4abb4c3afa9d3a5c8112b671",
     "type": "git",
     "url": "https://github.com/vecren/vui-material3.git"
   },
@@ -46,10 +46,10 @@
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
-    "dest-filename": "dbusto-0.1.1-46537b5c711da1a8.tar.zst",
-    "sha256": "46537b5c711da1a815a54a0b8883160b99535315e8520a8c8100ef80ae17af56",
+    "dest-filename": "dbusto-0.1.2-1775f11268136406.tar.zst",
+    "sha256": "1775f11268136406786d760037091933b59d293116a94b4b9796ced72885e09f",
     "type": "file",
-    "url": "https://registry.litocpp.org/packages/dbusto/dbusto-0.1.1.tar.zst"
+    "url": "https://registry.litocpp.org/packages/dbusto/dbusto-0.1.2.tar.zst"
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
@@ -67,10 +67,10 @@
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
-    "dest-filename": "licache-0.1.0-18e534e42edac82b.tar.zst",
-    "sha256": "18e534e42edac82bb0072e534e48cce94c6e35a765b3f227d46d3fd0aed7a3fb",
+    "dest-filename": "licache-0.1.1-8496694ddeeb02a8.tar.zst",
+    "sha256": "8496694ddeeb02a8dda9f81c1eea1840af535a31dd35981f985102b398ab2d6e",
     "type": "file",
-    "url": "https://registry.litocpp.org/packages/licache/licache-0.1.0.tar.zst"
+    "url": "https://registry.litocpp.org/packages/licache/licache-0.1.1.tar.zst"
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
@@ -102,10 +102,10 @@
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
-    "dest-filename": "liffto-0.1.2-3927f83d42727f73.tar.zst",
-    "sha256": "3927f83d42727f7325351172e55976cb79f9c3b52b1636cdb57f1561b68cfde5",
+    "dest-filename": "liffto-0.1.4-70fb4e3d7868316c.tar.zst",
+    "sha256": "70fb4e3d7868316c0236ab3d00924fcb5824bcbf56e52740642ae8e93c6d28a4",
     "type": "file",
-    "url": "https://registry.litocpp.org/packages/liffto/liffto-0.1.2.tar.zst"
+    "url": "https://registry.litocpp.org/packages/liffto/liffto-0.1.4.tar.zst"
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
@@ -137,10 +137,17 @@
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
-    "dest-filename": "lijpeg-0.1.1-4a21d31149fd16c3.tar.zst",
-    "sha256": "4a21d31149fd16c3987571dc94ed9907a1aa0760504d933aef3faf53882244dd",
+    "dest-filename": "liintl-0.1.0-082d94deb390ce7c.tar.zst",
+    "sha256": "082d94deb390ce7c0d157e6902e9a637d00992aeb99e631c45af40dbacfc7230",
     "type": "file",
-    "url": "https://registry.litocpp.org/packages/lijpeg/lijpeg-0.1.1.tar.zst"
+    "url": "https://registry.litocpp.org/packages/liintl/liintl-0.1.0.tar.zst"
+  },
+  {
+    "dest": ".lito/source-bundle/v1/registry/source",
+    "dest-filename": "lijpeg-0.1.2-9c716631c05cb81c.tar.zst",
+    "sha256": "9c716631c05cb81cc22b38e610f18aa2c537927fe9512b4e1bc2ffe56f46646f",
+    "type": "file",
+    "url": "https://registry.litocpp.org/packages/lijpeg/lijpeg-0.1.2.tar.zst"
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
@@ -193,10 +200,10 @@
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
-    "dest-filename": "liunicode-0.1.3-e66afe0e5f23c124.tar.zst",
-    "sha256": "e66afe0e5f23c12467a464b718fb380a912e9be464e7f8f7ba90b9db2d3f7e42",
+    "dest-filename": "liunicode-0.1.4-1fbcb40daf787a3d.tar.zst",
+    "sha256": "1fbcb40daf787a3daafa4d374115f4b45641894ef65d9693c8085c192f6b47c8",
     "type": "file",
-    "url": "https://registry.litocpp.org/packages/liunicode/liunicode-0.1.3.tar.zst"
+    "url": "https://registry.litocpp.org/packages/liunicode/liunicode-0.1.4.tar.zst"
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
@@ -228,122 +235,122 @@
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
-    "dest-filename": "rstd-alloc-0.1.22-e8e03d9463035e82.tar.zst",
-    "sha256": "e8e03d9463035e82e6eed0617294619d4a99ec8106d56e3323a72013bc1c3d1e",
+    "dest-filename": "rstd-alloc-0.1.23-80278dc1b2882419.tar.zst",
+    "sha256": "80278dc1b2882419a01492b9b836ccf048b58c9b8141456ffb1e9c21d043d8eb",
     "type": "file",
-    "url": "https://registry.litocpp.org/packages/rstd-alloc/rstd-alloc-0.1.22.tar.zst"
+    "url": "https://registry.litocpp.org/packages/rstd-alloc/rstd-alloc-0.1.23.tar.zst"
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
-    "dest-filename": "rstd-argparse-0.1.22-6767222c0b92f89d.tar.zst",
-    "sha256": "6767222c0b92f89dcf0387440b881e2fc8a4d496089e9d36d39c8ad0b85e0bfa",
+    "dest-filename": "rstd-argparse-0.1.23-44b0e2402f8f319f.tar.zst",
+    "sha256": "44b0e2402f8f319fc322eb79c89d09d3f8729d0594789687b62c6c7004052815",
     "type": "file",
-    "url": "https://registry.litocpp.org/packages/rstd-argparse/rstd-argparse-0.1.22.tar.zst"
+    "url": "https://registry.litocpp.org/packages/rstd-argparse/rstd-argparse-0.1.23.tar.zst"
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
-    "dest-filename": "rstd-basic-0.1.22-d229567204d1722d.tar.zst",
-    "sha256": "d229567204d1722d7f08ea185f7eacceeddc54069c907fb3376d354d533c3e94",
+    "dest-filename": "rstd-basic-0.1.23-b654ccc58acbbda0.tar.zst",
+    "sha256": "b654ccc58acbbda02bd9812a61ecbbbedc421ba4c1a48ae2e36fe9b7ec2de364",
     "type": "file",
-    "url": "https://registry.litocpp.org/packages/rstd-basic/rstd-basic-0.1.22.tar.zst"
+    "url": "https://registry.litocpp.org/packages/rstd-basic/rstd-basic-0.1.23.tar.zst"
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
-    "dest-filename": "rstd-bench-0.1.22-32b12752905daf8c.tar.zst",
-    "sha256": "32b12752905daf8c9ee5b38c2a6879b07fe62aa484041158d225d953e4a0456b",
+    "dest-filename": "rstd-bench-0.1.23-f0b387a3d57af632.tar.zst",
+    "sha256": "f0b387a3d57af632be9b7b883bff3b0a5ebc40d6ff543449f3dbb1dd8966f0b2",
     "type": "file",
-    "url": "https://registry.litocpp.org/packages/rstd-bench/rstd-bench-0.1.22.tar.zst"
+    "url": "https://registry.litocpp.org/packages/rstd-bench/rstd-bench-0.1.23.tar.zst"
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
-    "dest-filename": "rstd-core-0.1.22-991c2c21d9d9ff52.tar.zst",
-    "sha256": "991c2c21d9d9ff521ee0ce6586138c3e0ed74e3edf3ad00bd663d9a0f5eb8603",
+    "dest-filename": "rstd-core-0.1.23-25cf20ec3ccdf816.tar.zst",
+    "sha256": "25cf20ec3ccdf816c25f62ffb7908ff73da2df3a58d41838ba2c36620d5cdf54",
     "type": "file",
-    "url": "https://registry.litocpp.org/packages/rstd-core/rstd-core-0.1.22.tar.zst"
+    "url": "https://registry.litocpp.org/packages/rstd-core/rstd-core-0.1.23.tar.zst"
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
-    "dest-filename": "rstd-cppstd-0.1.22-d360c2e9673ad496.tar.zst",
-    "sha256": "d360c2e9673ad4962fffb8adce3137058809acab2e8dd53819744e4453015d1e",
+    "dest-filename": "rstd-cppstd-0.1.23-31378672362b903e.tar.zst",
+    "sha256": "31378672362b903eb1c9fc35abd0257c9dc4872d1061dfd6d86c743ea5625ba1",
     "type": "file",
-    "url": "https://registry.litocpp.org/packages/rstd-cppstd/rstd-cppstd-0.1.22.tar.zst"
+    "url": "https://registry.litocpp.org/packages/rstd-cppstd/rstd-cppstd-0.1.23.tar.zst"
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
-    "dest-filename": "rstd-dlopn-0.1.22-00f494876e6ae69f.tar.zst",
-    "sha256": "00f494876e6ae69f6ce07895b0461e5c3af7d61518b2b9959d0f964f65efa50f",
+    "dest-filename": "rstd-dlopn-0.1.23-fa879c0b0ca66d5d.tar.zst",
+    "sha256": "fa879c0b0ca66d5db54d89f4b22056a7e4b6016d0e156552d986f823491fa53b",
     "type": "file",
-    "url": "https://registry.litocpp.org/packages/rstd-dlopn/rstd-dlopn-0.1.22.tar.zst"
+    "url": "https://registry.litocpp.org/packages/rstd-dlopn/rstd-dlopn-0.1.23.tar.zst"
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
-    "dest-filename": "rstd-json-0.1.22-dd17ba5a397be4d4.tar.zst",
-    "sha256": "dd17ba5a397be4d49ee5e2597f7f7b5038c62f4e0d78d39eb79e6b018f7c5d1f",
+    "dest-filename": "rstd-json-0.1.23-c946895d3feb53b3.tar.zst",
+    "sha256": "c946895d3feb53b302b3a9c1912f3039f62b59bd29d46cc8d9572042fbbc2bc8",
     "type": "file",
-    "url": "https://registry.litocpp.org/packages/rstd-json/rstd-json-0.1.22.tar.zst"
+    "url": "https://registry.litocpp.org/packages/rstd-json/rstd-json-0.1.23.tar.zst"
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
-    "dest-filename": "rstd-log-0.1.22-c7b0c84ff424f656.tar.zst",
-    "sha256": "c7b0c84ff424f6563e694691a4479a8ac629f06c3bf1bfb47d3127a7bd78db73",
+    "dest-filename": "rstd-log-0.1.23-4e6f4d79c2b1322b.tar.zst",
+    "sha256": "4e6f4d79c2b1322b541821d757fc7848cc642d9e1c7249d37fe45e6da516bad8",
     "type": "file",
-    "url": "https://registry.litocpp.org/packages/rstd-log/rstd-log-0.1.22.tar.zst"
+    "url": "https://registry.litocpp.org/packages/rstd-log/rstd-log-0.1.23.tar.zst"
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
-    "dest-filename": "rstd-macro-0.1.22-604506a5f0771407.tar.zst",
-    "sha256": "604506a5f0771407b24ff2013b9ee19a06167b29a8953b0398298a4f846cf1fa",
+    "dest-filename": "rstd-macro-0.1.23-dfda770faa95585f.tar.zst",
+    "sha256": "dfda770faa95585f0ebced467b6a0c826f254f333f5d10a89503985026141175",
     "type": "file",
-    "url": "https://registry.litocpp.org/packages/rstd-macro/rstd-macro-0.1.22.tar.zst"
+    "url": "https://registry.litocpp.org/packages/rstd-macro/rstd-macro-0.1.23.tar.zst"
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
-    "dest-filename": "rstd-nostd-0.1.22-ac957478a93e9f69.tar.zst",
-    "sha256": "ac957478a93e9f69707b5d5fbbaf0c60bb4beb09c4f673916aca7f0a1dc25b37",
+    "dest-filename": "rstd-nostd-0.1.23-3c2697d09ed377a8.tar.zst",
+    "sha256": "3c2697d09ed377a83e9467f81e9e8a64a634f3386a193a86fefdfe13998d08b9",
     "type": "file",
-    "url": "https://registry.litocpp.org/packages/rstd-nostd/rstd-nostd-0.1.22.tar.zst"
+    "url": "https://registry.litocpp.org/packages/rstd-nostd/rstd-nostd-0.1.23.tar.zst"
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
-    "dest-filename": "rstd-parse-0.1.22-00aa194a449c3bba.tar.zst",
-    "sha256": "00aa194a449c3bba8074d840a73dff632c1c950344347babde1c2272ba60df9b",
+    "dest-filename": "rstd-parse-0.1.23-e2614509fa6916d6.tar.zst",
+    "sha256": "e2614509fa6916d69e10a72b05b41f51b001b7a5e7adf3ce9ff2e7945c37dd22",
     "type": "file",
-    "url": "https://registry.litocpp.org/packages/rstd-parse/rstd-parse-0.1.22.tar.zst"
+    "url": "https://registry.litocpp.org/packages/rstd-parse/rstd-parse-0.1.23.tar.zst"
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
-    "dest-filename": "rstd-runtime-0.1.22-70e92b3786b0e38b.tar.zst",
-    "sha256": "70e92b3786b0e38bbc1aaeb8f0949cd6b7d272ec8100a5979b3e203d450fece4",
+    "dest-filename": "rstd-runtime-0.1.23-06b8137b56d03ceb.tar.zst",
+    "sha256": "06b8137b56d03ceb86587b122ad2dfb466d0db6b094f5aeee61e1c1852db6f2a",
     "type": "file",
-    "url": "https://registry.litocpp.org/packages/rstd-runtime/rstd-runtime-0.1.22.tar.zst"
+    "url": "https://registry.litocpp.org/packages/rstd-runtime/rstd-runtime-0.1.23.tar.zst"
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
-    "dest-filename": "rstd-serde-0.1.22-82682cfed9da08ee.tar.zst",
-    "sha256": "82682cfed9da08ee76a82e79f4e2d919fabe26e0a23d566bb239777c24f3334f",
+    "dest-filename": "rstd-serde-0.1.23-644245230ff7ca46.tar.zst",
+    "sha256": "644245230ff7ca46f5abf9fbc6845d4b9ba3b57f3cb0d82a70eecf35723273e9",
     "type": "file",
-    "url": "https://registry.litocpp.org/packages/rstd-serde/rstd-serde-0.1.22.tar.zst"
+    "url": "https://registry.litocpp.org/packages/rstd-serde/rstd-serde-0.1.23.tar.zst"
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
-    "dest-filename": "rstd-std-0.1.22-862ddac20cdb6909.tar.zst",
-    "sha256": "862ddac20cdb69090ee6393f93bff492ce8395ef7740a2d7dd4599c11678296b",
+    "dest-filename": "rstd-std-0.1.23-ec8fd5f0b59d95fc.tar.zst",
+    "sha256": "ec8fd5f0b59d95fc8878b6eea538c30f10bb462552e78a4217ced93dba289f93",
     "type": "file",
-    "url": "https://registry.litocpp.org/packages/rstd-std/rstd-std-0.1.22.tar.zst"
+    "url": "https://registry.litocpp.org/packages/rstd-std/rstd-std-0.1.23.tar.zst"
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
-    "dest-filename": "rstd-test-0.1.22-da2c29ffc6d997f3.tar.zst",
-    "sha256": "da2c29ffc6d997f3974f319944f1eecf2e64b00ad3c29411934f756495bd137a",
+    "dest-filename": "rstd-test-0.1.23-a40892c2730cdb0e.tar.zst",
+    "sha256": "a40892c2730cdb0ed564955ec42b2889da4c773477f16cb6c92bb1d500c28e0a",
     "type": "file",
-    "url": "https://registry.litocpp.org/packages/rstd-test/rstd-test-0.1.22.tar.zst"
+    "url": "https://registry.litocpp.org/packages/rstd-test/rstd-test-0.1.23.tar.zst"
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
-    "dest-filename": "rstd-toml-0.1.22-88e29a8b490ab569.tar.zst",
-    "sha256": "88e29a8b490ab569c54f156890d853cffb71c3c576692bdb1f653c975cbd7644",
+    "dest-filename": "rstd-toml-0.1.23-21cc6191611b8af7.tar.zst",
+    "sha256": "21cc6191611b8af7b2cb72b8cb68c7b85a25231c482a0f452a78bfbfd18f2f49",
     "type": "file",
-    "url": "https://registry.litocpp.org/packages/rstd-toml/rstd-toml-0.1.22.tar.zst"
+    "url": "https://registry.litocpp.org/packages/rstd-toml/rstd-toml-0.1.23.tar.zst"
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
@@ -354,87 +361,87 @@
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
-    "dest-filename": "veccss-0.1.0-576f885b4d3f9ca4.tar.zst",
-    "sha256": "576f885b4d3f9ca419bda1697d58d1b9e097f1b229a8c4c16d18f5b553b05121",
+    "dest-filename": "veccss-0.1.2-583f0f95d3e0849b.tar.zst",
+    "sha256": "583f0f95d3e0849bbe95c95d0555310fbe7efabbdd89cd5f16b64d0906d85cc4",
     "type": "file",
-    "url": "https://registry.litocpp.org/packages/veccss/veccss-0.1.0.tar.zst"
+    "url": "https://registry.litocpp.org/packages/veccss/veccss-0.1.2.tar.zst"
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
-    "dest-filename": "vecjs-host-0.1.2-3b98ff9bc892f4d0.tar.zst",
-    "sha256": "3b98ff9bc892f4d02045191736373a79dc922717e87798e169bde1d4fd2ead8b",
+    "dest-filename": "vecjs-host-0.1.3-f95e148e9158deb8.tar.zst",
+    "sha256": "f95e148e9158deb853cab2fe249fe4f3934697292ff946c0c2bf36e9a3fb9364",
     "type": "file",
-    "url": "https://registry.litocpp.org/packages/vecjs-host/vecjs-host-0.1.2.tar.zst"
+    "url": "https://registry.litocpp.org/packages/vecjs-host/vecjs-host-0.1.3.tar.zst"
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
-    "dest-filename": "vecjs-0.1.2-9c49724b8152ddce.tar.zst",
-    "sha256": "9c49724b8152ddced28bc6de48d480a9ff975197b8a742f121585fd03e7b9c76",
+    "dest-filename": "vecjs-0.1.3-ac6690503662f0b7.tar.zst",
+    "sha256": "ac6690503662f0b75e6b3286582d9b77a45175091055adddae13d2e812ff95cb",
     "type": "file",
-    "url": "https://registry.litocpp.org/packages/vecjs/vecjs-0.1.2.tar.zst"
+    "url": "https://registry.litocpp.org/packages/vecjs/vecjs-0.1.3.tar.zst"
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
-    "dest-filename": "vecsvg-0.1.1-a34d969af8768487.tar.zst",
-    "sha256": "a34d969af876848739e13fbdd75c4207f19080989a3d6d328d5eb7c14ce52ae2",
+    "dest-filename": "vecsvg-0.1.2-c47230a06ee0516e.tar.zst",
+    "sha256": "c47230a06ee0516e7e3ce690b983dbf05a0045072cea1bd2a595b24a04b49a4f",
     "type": "file",
-    "url": "https://registry.litocpp.org/packages/vecsvg/vecsvg-0.1.1.tar.zst"
+    "url": "https://registry.litocpp.org/packages/vecsvg/vecsvg-0.1.2.tar.zst"
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
-    "dest-filename": "vectext-0.1.2-c715acff4a8f1763.tar.zst",
-    "sha256": "c715acff4a8f176323fea9b89b8add830f119aa686b86a0e473055ffebf00863",
+    "dest-filename": "vectext-0.1.3-582b3d26b84dbb81.tar.zst",
+    "sha256": "582b3d26b84dbb81e64ec31a19152ca8429845498743fbdaace3ab90fd96ccf5",
     "type": "file",
-    "url": "https://registry.litocpp.org/packages/vectext/vectext-0.1.2.tar.zst"
+    "url": "https://registry.litocpp.org/packages/vectext/vectext-0.1.3.tar.zst"
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
-    "dest-filename": "vrento-0.1.2-e08f626a33afd8c3.tar.zst",
-    "sha256": "e08f626a33afd8c3f6d0b54b5d496df83d41b511e98c6726ef8f9fa7408190ad",
+    "dest-filename": "vrento-0.1.4-dba7290a7bd3f4af.tar.zst",
+    "sha256": "dba7290a7bd3f4afad78514bdf3dd12b83bd4708589c2fc89ca7367ccb86082f",
     "type": "file",
-    "url": "https://registry.litocpp.org/packages/vrento/vrento-0.1.2.tar.zst"
+    "url": "https://registry.litocpp.org/packages/vrento/vrento-0.1.4.tar.zst"
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
-    "dest-filename": "vui-compose-metadata-0.1.3-b9e40d2ef284aaee.tar.zst",
-    "sha256": "b9e40d2ef284aaeea58c290f96310c75a3f09fe37efc36e5c1b2046fc1ffb70b",
+    "dest-filename": "vui-compose-metadata-0.1.6-fe2a1ca489806a69.tar.zst",
+    "sha256": "fe2a1ca489806a691b0bf4a3ec5fefc784ff2e31624ec07ffb36ffc027047e73",
     "type": "file",
-    "url": "https://registry.litocpp.org/packages/vui-compose-metadata/vui-compose-metadata-0.1.3.tar.zst"
+    "url": "https://registry.litocpp.org/packages/vui-compose-metadata/vui-compose-metadata-0.1.6.tar.zst"
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
-    "dest-filename": "vui-compose-plugin-0.1.3-a7dfcbe23625e463.tar.zst",
-    "sha256": "a7dfcbe23625e46315d7a895fd51c83f0f16689b90877e4198215d858b9d5580",
+    "dest-filename": "vui-compose-plugin-0.1.6-e488cf8c910e492b.tar.zst",
+    "sha256": "e488cf8c910e492b5cc056b756557116e5ce6b8df6f0db1f9887da635a958e13",
     "type": "file",
-    "url": "https://registry.litocpp.org/packages/vui-compose-plugin/vui-compose-plugin-0.1.3.tar.zst"
+    "url": "https://registry.litocpp.org/packages/vui-compose-plugin/vui-compose-plugin-0.1.6.tar.zst"
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
-    "dest-filename": "vui-host-0.1.3-1e442e4899645d6d.tar.zst",
-    "sha256": "1e442e4899645d6d1c80aa5345a6ddf306eaf4f473718c2c2eeae667e3c98fc4",
+    "dest-filename": "vui-host-0.1.6-8ef7f9d5e4165c32.tar.zst",
+    "sha256": "8ef7f9d5e4165c32fb5405f7e20d125912ebd91a67f404a35ca8aa3bfb49c3e5",
     "type": "file",
-    "url": "https://registry.litocpp.org/packages/vui-host/vui-host-0.1.3.tar.zst"
+    "url": "https://registry.litocpp.org/packages/vui-host/vui-host-0.1.6.tar.zst"
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
-    "dest-filename": "vui-render-0.1.3-8eff4af886eaae21.tar.zst",
-    "sha256": "8eff4af886eaae2182ec9232ee0d94b43d7b763bd521a47421c092b7ef08aac7",
+    "dest-filename": "vui-render-0.1.6-10daaf446109c34b.tar.zst",
+    "sha256": "10daaf446109c34b5ea4dfc7d1a58385e17f0d76e8ae50e3d87f8c09f1ac8911",
     "type": "file",
-    "url": "https://registry.litocpp.org/packages/vui-render/vui-render-0.1.3.tar.zst"
+    "url": "https://registry.litocpp.org/packages/vui-render/vui-render-0.1.6.tar.zst"
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
-    "dest-filename": "vui-tools-0.1.3-627aed95a047df1e.tar.zst",
-    "sha256": "627aed95a047df1e4aefa3cd9bfbd182409416644925a5e626bd914cacd3da19",
+    "dest-filename": "vui-tools-0.1.6-c31e1e0e5c8a49b8.tar.zst",
+    "sha256": "c31e1e0e5c8a49b8f1a967b6eb0737bfc39587fb996864475b810211df94bc80",
     "type": "file",
-    "url": "https://registry.litocpp.org/packages/vui-tools/vui-tools-0.1.3.tar.zst"
+    "url": "https://registry.litocpp.org/packages/vui-tools/vui-tools-0.1.6.tar.zst"
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
-    "dest-filename": "vui-0.1.3-35048f25d46ec941.tar.zst",
-    "sha256": "35048f25d46ec94182fa0851547c59a9b82173a0956e86b2a60fdcbe3d90ba6c",
+    "dest-filename": "vui-0.1.6-6e2eb9265291dc1d.tar.zst",
+    "sha256": "6e2eb9265291dc1da061b8c88664bbf280f7661614caf5dc6d5d69ed0611e70b",
     "type": "file",
-    "url": "https://registry.litocpp.org/packages/vui/vui-0.1.3.tar.zst"
+    "url": "https://registry.litocpp.org/packages/vui/vui-0.1.6.tar.zst"
   },
   {
     "dest": ".lito/source-bundle/v1/registry/source",
